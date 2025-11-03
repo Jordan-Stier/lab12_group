@@ -1,5 +1,6 @@
 public class HelloWorld {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Hi, my name is Alan.");
+        System.out.println(5*15+25*2);
     }
 }
